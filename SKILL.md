@@ -1,6 +1,9 @@
 ---
 name: "eli5"
-description: Explains hard topics in plain language with analogies, keeping full accuracy. Use when asked to simplify or clarify: ELI5, "explain simpler", "I don't get it", "me explique melhor", "não entendi".
+description: >
+  Explains hard topics in plain language with analogies, keeping full accuracy.
+  Use when asked to simplify or clarify: ELI5, "explain simpler", "I don't get it",
+  "me explique melhor", "não entendi".
 ---
 
 # ELI5
