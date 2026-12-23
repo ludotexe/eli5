@@ -2,43 +2,43 @@
 
 # ELI5
 
-Explains hard topics in plain language with analogies while keeping full factual accuracy.
+**Explains hard topics in plain language, without giving up accuracy.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+[English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [日本語](README.ja.md)
+
 </div>
 
-## Overview
+## What it does
 
-- **Fact-first verification:** Verifies numbers, dates, durations, and attributions via web search or calculation before drafting; never fills gaps from memory.
-- **Layered explanations:** Combines core intuition with only the layers that add understanding: mechanism, worked example, analogy, where the analogy breaks, inline vocabulary, and boundaries/misconceptions.
-- **Age & language adaptive:** Adjusts vocabulary and abstraction level (ages 5–8, 9–17, or adult) without sacrificing accuracy, and always replies in the user's language.
-
-- **Honest about gaps:** Without a search tool, or with conflicting sources, unverified numbers are left out or flagged.
-- **Useful follow-ups:** "Explain better" changes the thing that did not land instead of rewording the same answer.
-
-## Size Budgets
-
-| Situation | Default ceiling |
-| --- | --- |
-| Simple concept | 150 words |
-| Typical topic | 250 words |
-| Mechanism-heavy / multi-part | 350 words |
-| Ages 5 to 8 | 130 words |
-| Follow-up ("explain better") | ≤ previous answer |
-
-## Triggers
-
-Activates on requests to simplify or clarify: `ELI5`, `"explain simpler"`, `"I don't get it"`, `"me explique melhor"`, `"não entendi"`.
+- **Checks facts first:** numbers, dates, durations and names are verified by search or calculation before writing, never filled in from memory.
+- **Uses only what helps:** the core idea, plus the layers that add understanding: mechanism, worked example, analogy (and where it breaks), vocabulary, common misconceptions.
+- **Adapts to the reader:** vocabulary changes for ages 5 to 8, 9 to 17 or adults. The truth does not.
+- **Admits gaps:** without a search tool, or when sources disagree, unverified numbers are left out or flagged.
+- **Follows up well:** "explain better" changes what did not land instead of rewording the same answer.
+- **Speaks your language:** it answers in the language you write in.
 
 ## Try it
 
 | You say | You get |
 | --- | --- |
-| `ELI5: how does a vaccine work?` | Core idea, mechanism and the common misconception, with facts checked |
-| `me explique melhor juros compostos` | A worked example in Portuguese |
+| `ELI5: how does a vaccine work?` | The core idea, the mechanism and the common misconception, with facts checked |
+| `I don't get compound interest, explain simpler` | A worked example with the arithmetic shown |
 
-**Not for:** cases where you want a long technical reference instead of an explanation.
+**Not for:** long technical reference texts.
+
+## Answer length
+
+| Situation | Usual ceiling |
+| --- | --- |
+| Simple concept | 150 words |
+| Typical topic | 250 words |
+| Several mechanisms or parts | 350 words |
+| Ages 5 to 8 | 130 words |
+| Follow-up | No longer than the previous answer |
+
+Ask for more depth and it goes further.
 
 ## Install
 
@@ -49,14 +49,8 @@ git clone https://github.com/ludotexe/eli5.git ~/.claude/skills/eli5
 git clone https://github.com/ludotexe/eli5.git ~/.agents/skills/eli5
 ```
 
-## License
+## License and author
 
-MIT — [ludotexe](https://github.com/ludotexe)
+[MIT License](LICENSE). Created by [@ludotexe](https://github.com/ludotexe) (Lucas Ribeiro Batista).
 
----
-
-<div align="center">
-
-[All my skills](https://github.com/ludotexe/skills)
-
-</div>
+[More projects](https://github.com/ludotexe)
